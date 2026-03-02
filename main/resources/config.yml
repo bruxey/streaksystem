@@ -1,0 +1,19 @@
+milestones:
+  - 5
+  - 10
+  - 15
+
+messages:
+  self: "&aKillstreak: &e%streak%"
+  reset: "&7Deine Killstreak wurde zurückgesetzt (&c0&7)."
+  broadcast: "&6%player% &ehat eine Killstreak von &c%streak% &eerreicht!"
+  reward: "&bReward für Streak %streak% erhalten!"
+  command: "&aDeine aktuelle Killstreak: &e%streak%"
+
+rewards:
+  "5":
+    - "give %player% golden_apple 2"
+  "10":
+    - "give %player% diamond 1"
+  "15":
+    - "give %player% netherite_ingot 1"

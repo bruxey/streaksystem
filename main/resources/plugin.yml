@@ -1,0 +1,8 @@
+name: StreakSystem
+version: 1.0
+main: org.example.bruxey.gun.streaksystem.StreakSystem
+api-version: "1.21"
+
+commands:
+  streak:
+    description: Zeigt deine Killstreak
